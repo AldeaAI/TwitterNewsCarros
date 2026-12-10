@@ -1,9 +1,5 @@
 [
     {
-        "url": "https://www.milenio.com/negocios/expertos-preven-guerra-precios-para-sostener-ventas-autos-2027",
-        "date": "2026-12-02T12:16:20.847171"
-    },
-    {
         "url": "https://heraldodemexico.com.mx/nacional/2026/12/2/venta-de-autos-crece-4-en-mexico-pero-un-tercio-de-las-agencias-esta-en-riesgo-amda-2926661.html",
         "date": "2026-12-04T10:06:52.314007"
     },
@@ -26,5 +22,9 @@
     {
         "url": "https://expansion.mx/empresas/2026/12/08/general-motors-ventas-autos-chinos-mexico-2026",
         "date": "2026-12-09T00:33:22.520048"
+    },
+    {
+        "url": "https://www.elfinanciero.com.mx/empresas/2026/12/08/produccion-y-exportacion-de-autos-ligan-tres-meses-a-la-baja-en-noviembre/",
+        "date": "2026-12-10T04:55:05.592959"
     }
 ]
